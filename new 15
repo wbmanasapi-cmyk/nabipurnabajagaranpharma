@@ -1,0 +1,330 @@
+<!-- ================== index.html ================== -->
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>D.Pharm College</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<header>
+<h1>D.Pharm College</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="course.html">Course</a>
+<a href="faculty.html">Faculty</a>
+<a href="admission.html">Admission</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>Welcome to D.Pharm College</h2>
+<p>Quality Education in Pharmaceutical Sciences</p>
+</section>
+
+<section>
+<h2>About the Institute</h2>
+<p>Our institute offers Diploma in Pharmacy (D.Pharm) program with modern laboratories, qualified faculty and practical training.</p>
+</section>
+
+<section>
+<h2>Notice Board</h2>
+<ul>
+<li>Admission open for 2026 session</li>
+<li>PCI inspection completed</li>
+<li>First year classes start from July</li>
+</ul>
+</section>
+
+<footer>
+<p>© 2026 D.Pharm College</p>
+</footer>
+</body>
+</html>
+
+
+<!-- ================== about.html ================== -->
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>About - D.Pharm College</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<header>
+<h1>D.Pharm College</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="course.html">Course</a>
+<a href="faculty.html">Faculty</a>
+<a href="admission.html">Admission</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section>
+<h2>About Our College</h2>
+<p>This college was established to provide quality pharmaceutical education and training to students.</p>
+
+<h3>Vision</h3>
+<p>To become a leading institute in pharmaceutical education.</p>
+
+<h3>Mission</h3>
+<p>To develop skilled pharmacy professionals.</p>
+</section>
+
+<footer>
+<p>© 2026 D.Pharm College</p>
+</footer>
+</body>
+</html>
+
+
+<!-- ================== course.html ================== -->
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Course</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<header>
+<h1>D.Pharm College</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="course.html">Course</a>
+<a href="faculty.html">Faculty</a>
+<a href="admission.html">Admission</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section>
+<h2>Diploma in Pharmacy (D.Pharm)</h2>
+<p>Duration: 2 Years</p>
+<p>Eligibility: 10+2 with Science (Physics, Chemistry, Biology/Math)</p>
+<p>Approved by PCI</p>
+</section>
+
+<footer>
+<p>© 2026 D.Pharm College</p>
+</footer>
+</body>
+</html>
+
+
+<!-- ================== faculty.html ================== -->
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Faculty</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<header>
+<h1>D.Pharm College</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="course.html">Course</a>
+<a href="faculty.html">Faculty</a>
+<a href="admission.html">Admission</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section>
+<h2>Faculty Members</h2>
+<table>
+<tr><th>Name</th><th>Qualification</th><th>Experience</th></tr>
+<tr><td>Dr. A Kumar</td><td>M.Pharm</td><td>10 Years</td></tr>
+<tr><td>Ms. S Das</td><td>B.Pharm</td><td>5 Years</td></tr>
+</table>
+</section>
+
+<footer>
+<p>© 2026 D.Pharm College</p>
+</footer>
+</body>
+</html>
+
+
+<!-- ================== admission.html ================== -->
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Admission</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<header>
+<h1>D.Pharm College</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="course.html">Course</a>
+<a href="faculty.html">Faculty</a>
+<a href="admission.html">Admission</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section>
+<h2>Admission Process</h2>
+<ol>
+<li>Submit application form</li>
+<li>Provide required documents</li>
+<li>Merit based selection</li>
+</ol>
+</section>
+
+<footer>
+<p>© 2026 D.Pharm College</p>
+</footer>
+</body>
+</html>
+
+
+<!-- ================== gallery.html ================== -->
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Gallery</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<header>
+<h1>D.Pharm College</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="course.html">Course</a>
+<a href="faculty.html">Faculty</a>
+<a href="admission.html">Admission</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section>
+<h2>Campus Gallery</h2>
+<div class="gallery">
+<img src="images/campus1.jpg">
+<img src="images/lab1.jpg">
+<img src="images/classroom.jpg">
+</div>
+</section>
+
+<footer>
+<p>© 2026 D.Pharm College</p>
+</footer>
+</body>
+</html>
+
+
+<!-- ================== contact.html ================== -->
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Contact</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<header>
+<h1>D.Pharm College</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="course.html">Course</a>
+<a href="faculty.html">Faculty</a>
+<a href="admission.html">Admission</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section>
+<h2>Contact Us</h2>
+<p>Address: Your College Address</p>
+<p>Phone: +91 XXXXX XXXXX</p>
+<p>Email: info@college.com</p>
+</section>
+
+<footer>
+<p>© 2026 D.Pharm College</p>
+</footer>
+</body>
+</html>
+
+
+<!-- ================== css/style.css ================== -->
+body{
+font-family:Arial;
+margin:0;
+}
+
+header{
+background:#003366;
+color:white;
+padding:15px;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+}
+
+.hero{
+background:#e6f0ff;
+padding:40px;
+text-align:center;
+}
+
+section{
+padding:20px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+table,th,td{
+border:1px solid #ccc;
+padding:10px;
+}
+
+.gallery img{
+width:30%;
+margin:10px;
+}
+
+footer{
+background:#333;
+color:white;
+text-align:center;
+padding:10px;
+}
